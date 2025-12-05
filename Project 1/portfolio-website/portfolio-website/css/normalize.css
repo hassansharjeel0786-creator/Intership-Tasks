@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    line-height: 1.15; /* 1.15 is the used line-height for most browsers */
+    -webkit-text-size-adjust: 100%; /* Prevent adjustments of font size after orientation changes in iOS */
+}
+
+body {
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit; /* Reset heading font sizes */
+    font-weight: inherit; /* Reset heading font weights */
+}
+
+p {
+    margin: 0; /* Reset paragraph margin */
+}
+
+a {
+    text-decoration: none; /* Remove underline from links */
+    color: inherit; /* Inherit color from parent */
+}
+
+ul {
+    list-style: none; /* Remove bullet points from lists */
+    padding: 0; /* Remove padding from lists */
+}
+
+img {
+    max-width: 100%; /* Make images responsive */
+    height: auto; /* Maintain aspect ratio */
+}
+
+button {
+    border: none; /* Remove default button border */
+    padding: 0; /* Remove default button padding */
+    font-family: inherit; /* Inherit font from parent */
+    font-size: inherit; /* Inherit font size from parent */
+    color: inherit; /* Inherit color from parent */
+    cursor: pointer; /* Change cursor to pointer */
+}

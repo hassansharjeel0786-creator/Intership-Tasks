@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-website",
+  "version": "1.0.0",
+  "description": "A single-page portfolio website showcasing projects and a contact form.",
+  "main": "index.html",
+  "scripts": {
+    "start": "open index.html"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "projects",
+    "contact"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
